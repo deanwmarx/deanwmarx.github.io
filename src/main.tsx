@@ -1,17 +1,17 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import { App } from './app/App'
-import { AppProviders } from './app/AppProviders'
-import './styles/index.css'
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import { App } from "./app/App";
+import { AppProviders } from "./app/AppProviders";
+import "./styles/index.css";
 
-const root = document.getElementById('root')
+const root = document.getElementById("root");
 
-if (!root) throw new Error('The application root element is missing.')
+if (!root) throw new Error("The application root element is missing.");
 
 createRoot(root).render(
-  <StrictMode>
-    <AppProviders>
-      <App />
-    </AppProviders>
-  </StrictMode>,
-)
+	<StrictMode>
+		<AppProviders>
+			<App />
+		</AppProviders>
+	</StrictMode>,
+);
