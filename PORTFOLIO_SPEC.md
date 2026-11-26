@@ -485,6 +485,8 @@ Budgit automatic views: cycle every five seconds while at least half the showcas
 
 Phase 4 preview maintenance: extract and test zoom/pan bounds, accounting for intrinsic image size on large viewports; clear cancelled pointer tracking; centralise manual showcase selection and name the autoplay interval. Wait for pending image decoding before scheduling another automatic change. Expand preview dispatch for readability. Preserve existing presentation, controls, content and responsive dimensions.
 
+Phase 4 FiMo preview update: the generic project shows the live calculator’s desktop palette and mobile recipe sheet in the same paired frames as UNAFFI. Both previews show the Apricot recipe and open individually in the fullscreen viewer. The project displays a Live badge and links to the deployed calculator and its source repository.
+
 Remove the visible Play/Pause button as requested. Retain five-second automatic cycling, hover/focus/fullscreen/visibility pauses, reduced-motion support, and manual selection stopping autoplay for the mounted showcase. Arrows and labelled selectors remain.
 
 Mobile separators: replace ruler tick clusters with continuous blue separators featuring a shallow offset and 45-degree corners. Vary the offset position, length and direction deterministically between sections. Retain section gap positioning, no mobile drawing animation or symbols; desktop blueprint line stays unchanged.

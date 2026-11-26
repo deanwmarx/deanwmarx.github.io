@@ -66,8 +66,12 @@
     ],
     "links": [
       {
+        "label": "Live site",
+        "href": "https://deanwmarx.github.io/polymer-clay-recipe-calculator/"
+      },
+      {
         "label": "Code",
-        "href": "https://github.com/deanwmarx/clay-color-recipe-generator"
+        "href": "https://github.com/deanwmarx/polymer-clay-recipe-calculator"
       }
     ],
     "highlights": [],
@@ -75,14 +79,21 @@
       {
         "id": "recipe-calculator",
         "src": "/images/fimo-recipe-calculator.webp",
-        "alt": "FIMO True Colours recipe calculator showing colour swatches and a pastel yellow-orange recipe with white, True Yellow and True Red clay quantities and preparation instructions.",
+        "alt": "Desktop calculator showing the FIMO colour palette and the Apricot recipe, with clay quantities and preparation steps.",
         "width": 1600,
-        "height": 803
+        "height": 960
       }
     ],
-    "status": "ready-to-run",
-    "browserAddress": "Local preview",
-    "browserTitle": "FIMO True Colours - Recipe Calculator"
+    "status": "live",
+    "mobileMedia": {
+      "id": "recipe-calculator-mobile",
+      "src": "/images/fimo-recipe-calculator-mobile.webp",
+      "alt": "Mobile recipe sheet showing Apricot, a 10 gram total weight, and the quantities of White, True Yellow and True Red clay.",
+      "width": 390,
+      "height": 760
+    },
+    "browserAddress": "deanwmarx.github.io/polymer-clay-recipe-calculator/",
+    "browserTitle": "Polymer Clay Recipe Calculator"
   },
   {
     "id": "budgit",

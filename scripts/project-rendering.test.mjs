@@ -39,7 +39,7 @@ for (const template of ['generic', 'featured']) {
 }
 
 test('real media retains dimensions, alternative text and lazy loading; optional content can be empty', () => {
-  const project = { ...original[1], role: undefined, status: undefined, showcase: undefined, supportingText: undefined, links: [], highlights: [], media: [{ id: 'preview', src: '/images/example.webp', alt: 'Example recipe output', width: 800, height: 600 }] }
+  const project = { ...original[1], role: undefined, status: undefined, showcase: undefined, mobileMedia: undefined, supportingText: undefined, links: [], highlights: [], media: [{ id: 'preview', src: '/images/example.webp', alt: 'Example recipe output', width: 800, height: 600 }] }
   const html = render([project])
   assert.match(html, /alt="Example recipe output"/)
   assert.match(html, /width="800" height="600" loading="lazy"/)

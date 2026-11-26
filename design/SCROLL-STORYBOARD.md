@@ -376,6 +376,8 @@ Budgit automatic views: cycle every five seconds while at least half the showcas
 
 Phase 4 preview maintenance: extract and test zoom/pan bounds, accounting for intrinsic image size on large viewports; clear cancelled pointer tracking; centralise manual showcase selection and name the autoplay interval. Wait for pending image decoding before scheduling another automatic change. Expand preview dispatch for readability. Preserve existing presentation, controls, content and responsive dimensions.
 
+FiMo uses the shared UNAFFI device composition. Overlay the phone’s Apricot recipe sheet on the desktop view of the palette and recipe. Use the published calculator address in the desktop frame and present Live site as the primary action, followed by Code.
+
 Remove the visible Play/Pause button as requested. Retain five-second automatic cycling, hover/focus/fullscreen/visibility pauses, reduced-motion support, and manual selection stopping autoplay for the mounted showcase. Arrows and labelled selectors remain.
 
 Mobile separators: replace ruler tick clusters with continuous blue separators featuring a shallow offset and 45-degree corners. Vary the offset position, length and direction deterministically between sections. Retain section gap positioning, no mobile drawing animation or symbols; desktop blueprint line stays unchanged.
